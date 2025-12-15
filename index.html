@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>DakiNusa - SIMAKSI Pendakian</title>
+
+    <!-- File CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CARD UTAMA -->
+<div class="card">
+
+    <!-- JUDUL -->
+    <h1>🌄 DakiNusa</h1>
+    <p class="subtitle">Sistem Pemesanan SIMAKSI Pendakian Gunung Indonesia</p>
+
+    <!-- PILIH GUNUNG -->
+    <div class="form-group">
+        <label>Gunung Tujuan</label>
+        <select id="gunung">
+            <option value="">-- Pilih Gunung --</option>
+            <option value="semeru">Gunung Semeru</option>
+            <option value="merbabu">Gunung Merbabu</option>
+            <option value="prau">Gunung Prau</option>
+            <option value="rinjani">Gunung Rinjani</option>
+        </select>
+        <small id="kuotaInfo"></small>
+    </div>
+
+    <!-- TANGGAL PENDAKIAN -->
+    <div class="form-row">
+        <div>
+            <label>Tanggal Mulai</label>
+            <input type="date" id="tglMulai">
+        </div>
+        <div>
+            <label>Tanggal Selesai</label>
+            <input type="date" id="tglSelesai">
+        </div>
+    </div>
+
+    <!-- LAMA PENDAKIAN (OTOMATIS) -->
+    <div class="form-group">
+        <label>Lama Pendakian</label>
+        <input type="text" id="lamaHari" readonly>
+    </div>
+
+    <!-- JUMLAH PENDAKI -->
+    <div class="form-group">
+        <label>Jumlah Pendaki</label>
+        <input type="number" id="jumlah" min="1">
+    </div>
+
+    <!-- TOMBOL BOOKING -->
+    <button onclick="booking()">Lanjut Booking</button>
+
+    <!-- HASIL BOOKING -->
+    <div id="hasil"></div>
+
+    <!-- TOMBOL AKSI SETELAH BOOKING -->
+    <div class="action-buttons" id="actionButtons" style="display:none;">
+        <button class="secondary" onclick="kembali()">⬅ Kembali</button>
+    </div>
+
+</div>
+
+<!-- File JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
